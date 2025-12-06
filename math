@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ashis Pati | Maths Tuition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background:#f5f7fb; color:#222; line-height:1.6; }
+    a { text-decoration:none; color:inherit; }
+
+    header { background:#0d47a1; color:#fff; padding:16px 24px; position:sticky; top:0; z-index:10; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; }
+    .logo { font-size:20px; font-weight:bold; }
+    nav a { margin-left:16px; font-size:14px; }
+
+    .btn-primary {
+      display:inline-block; padding:10px 20px; border-radius:4px;
+      background:#ffb300; color:#000; font-weight:bold; font-size:14px;
+    }
+
+    .hero {
+      padding:40px 20px; background:#e3f2fd;
+    }
+    .hero-inner {
+      max-width:1100px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; gap:24px;
+    }
+    .hero-text { flex:1 1 260px; }
+    .hero-text h1 { font-size:28px; margin-bottom:10px; }
+    .hero-text h2 { font-size:18px; margin-bottom:10px; color:#0d47a1; }
+    .hero-text ul { margin:10px 0 16px 18px; font-size:14px; }
+    .hero-card {
+      flex:0 0 280px; background:#fff; padding:16px; border-radius:8px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    }
+    .hero-card h3 { margin-bottom:6px; font-size:16px; }
+
+    section { max-width:1100px; margin:24px auto; padding:0 20px; }
+    section h2 { font-size:20px; margin-bottom:8px; color:#0d47a1; }
+    section p { margin-bottom:8px; font-size:14px; }
+    .two-col { display:flex; flex-wrap:wrap; gap:24px; }
+    .two-col > div { flex:1 1 260px; }
+
+    .card-list { display:flex; flex-wrap:wrap; gap:16px; margin-top:8px; }
+    .card {
+      flex:1 1 240px; background:#fff; border-radius:8px;
+      padding:12px; box-shadow:0 2px 6px rgba(0,0,0,0.06); font-size:14px;
+    }
+    .card h3 { font-size:15px; margin-bottom:4px; }
+
+    .badge { display:inline-block; background:#e3f2fd; color:#0d47a1; padding:2px 8px;
+             font-size:12px; border-radius:12px; margin-right:4px; margin-bottom:4px; }
+
+    .contact-box {
+      background:#fff; border-radius:8px; padding:16px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.08); font-size:14px;
+    }
+    .contact-row { margin-bottom:8px; }
+    label { display:block; font-size:13px; margin-bottom:4px; }
+    input, textarea {
+      width:100%; padding:8px; border-radius:4px; border:1px solid #ccc; font-size:13px;
+    }
+    textarea { min-height:80px; resize:vertical; }
+    .btn-submit {
+      margin-top:10px; padding:10px 18px; border:0; border-radius:4px;
+      background:#0d47a1; color:#fff; font-weight:bold; cursor:pointer; font-size:14px;
+    }
+
+    footer {
+      margin-top:32px; background:#0d47a1; color:#fff;
+      padding:16px 20px; font-size:12px;
+    }
+    footer .inner { max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+
+    @media (max-width:768px) {
+      .hero-inner { flex-direction:column; }
+      nav { display:none; } /* keep header simple on mobile */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="topbar">
+      <div class="logo">ASHIS PATI | MATHS TUITION</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#approach">Teaching</a>
+        <a href="#contact" class="btn-primary">Call: 9933825908</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Focused Maths Coaching for Classes 8–12</h1>
+        <h2>MSc in Mathematics • Gandhinagar, Lane No. 10</h2>
+        <ul>
+          <li>Concept-focused teaching for strong foundations</li>
+          <li>Exam-oriented practice with regular tests</li>
+          <li>Personal doubt-clearing and small batch size</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Enroll Now – 9933825908</a>
+      </div>
+      <div class="hero-card">
+        <h3>Quick Info</h3>
+        <p><strong>Teacher:</strong> Ashis Pati (MSc Mathematics)</p>
+        <p><strong>Classes:</strong> 8, 9, 10, 11, 12</p>
+        <p><strong>Subject:</strong> Mathematics only</p>
+        <p><strong>Location:</strong> Gandhinagar, Lane No. 10</p>
+        <p><strong>Mode:</strong> Offline (home tuition / batch)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About the Teacher</h2>
+    <div class="two-col">
+      <div>
+        <p>Maths tuition by Ashis Pati, MSc in Mathematics, focused on building clear concepts and confidence in problem solving.</p>
+        <p>Students receive structured notes, regular homework, and feedback so that school exams and board exams feel predictable and manageable.</p>
+      </div>
+      <div>
+        <p><strong>Highlights:</strong></p>
+        <p>• Individual attention in small batches  
+        • Board-oriented syllabus coverage  
+        • Special focus on weak areas and basics</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Classes -->
+  <section id="classes">
+    <h2>Classes & Syllabus</h2>
+    <p>Mathematics coaching for CBSE/State Board students from Class 8 to Class 12.</p>
+
+    <div class="card-list">
+      <div class="card">
+        <h3>Classes 8–10</h3>
+        <p>Strong basics in algebra, geometry, mensuration, and statistics with chapter-wise practice and tests.</p>
+        <span class="badge">Weekly tests</span>
+        <span class="badge">NCERT + extra</span>
+      </div>
+      <div class="card">
+        <h3>Class 11</h3>
+        <p>Functions, trigonometry, sequences, limits, and more with emphasis on understanding and proof-style questions.</p>
+        <span class="badge">Concept focus</span>
+        <span class="badge">Doubt sessions</span>
+      </div>
+      <div class="card">
+        <h3>Class 12</h3>
+        <p>Differentiation, integration, vectors, probability and application-based questions aligned with board exam patterns.</p>
+        <span class="badge">Board-oriented</span>
+        <span class="badge">Sample papers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaching Approach -->
+  <section id="approach">
+    <h2>Teaching Approach</h2>
+    <div class="two-col">
+      <div>
+        <p><strong>Concept-focused teaching:</strong> Every topic starts from basics, moves to standard questions, and then advanced applications.</p>
+        <p><strong>Exam-oriented practice:</strong> Regular tests, previous year questions, and time-bound practice to improve speed and accuracy.</p>
+      </div>
+      <div>
+        <p><strong>Batch structure:</strong></p>
+        <p>• Limited students per batch  
+        • Separate doubt-clearing slots  
+        • Parent updates on performance</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact & Admission</h2>
+    <div class="two-col">
+      <div class="contact-box">
+        <div class="contact-row"><strong>Phone / WhatsApp:</strong> 9933825908</div>
+        <div class="contact-row"><strong>Location:</strong> Gandhinagar, Lane No. 10</div>
+        <div class="contact-row"><strong>Timings:</strong> Morning & Evening batches (as per schedule)</div>
+        <p>Call or send a WhatsApp message with your class, school name, and preferred time to know available seats.</p>
+      </div>
+      <div class="contact-box">
+        <form>
+          <div class="contact-row">
+            <label for="name">Student Name</label>
+            <input id="name" type="text" placeholder="Your name" />
+          </div>
+          <div class="contact-row">
+            <label for="class">Class</label>
+            <input id="class" type="text" placeholder="8 / 9 / 10 / 11 / 12" />
+          </div>
+          <div class="contact-row">
+            <label for="phone">Parent Contact Number</label>
+            <input id="phone" type="text" placeholder="Mobile number" />
+          </div>
+          <div class="contact-row">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Preferred batch timing or any question"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Enquiry (Demo)</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="inner">
+      <div>© <span id="year"></span> Ashis Pati Maths Tuition. All rights reserved.</div>
+      <div>Gandhinagar, Lane No. 10 • Phone: 9933825908</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
